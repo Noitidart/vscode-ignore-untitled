@@ -4,6 +4,10 @@
   "description": "You use new tabs for scratch work? Does it annoy you when operations like 'Close Other Editors in Group' are blocked by untitled files?",
   "version": "1.0.0",
   "publisher": "Noitidart",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Noitidart/vscode-ignore-untitled.git"
+  },
   "engines": {
     "vscode": "^1.67.0"
   },
